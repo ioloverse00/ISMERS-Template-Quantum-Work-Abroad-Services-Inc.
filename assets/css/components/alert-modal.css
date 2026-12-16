@@ -1,0 +1,50 @@
+.quantum-alert {
+    --bs-modal-width: 27rem;
+    --bs-modal-border-radius: var(--radius-xxl);
+    --bs-modal-bg: var(--card-background);
+    backdrop-filter: blur(4px);
+    overflow-wrap: anywhere;
+}
+
+.quantum-alert .modal-content {
+    box-shadow: var(--shadow-lg);
+}
+
+.quantum-alert-icon {
+    display: inline-grid;
+    place-items: center;
+    width: 4rem;
+    height: 4rem;
+    border-radius: 50%;
+    font-size: 1.875rem;
+}
+
+.quantum-alert .btn-custom {
+    min-width: 7rem;
+    max-width: 100%;
+}
+
+.quantum-alert .btn-primary {
+    --bs-btn-bg: var(--brand-forest-medium);
+    --bs-btn-hover-bg: var(--brand-forest-dark);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .quantum-alert.fade .modal-dialog {
+        transform: translateY(8px) scale(.96);
+        transition: transform .2s ease-out;
+    }
+
+    .quantum-alert.show .modal-dialog {
+        transform: none;
+    }
+
+    .quantum-alert.show .quantum-alert-icon {
+        animation: quantum-icon-in .22s ease-out;
+    }
+}
+
+@keyframes quantum-icon-in {
+    from { opacity: 0; transform: scale(.75); }
+    to { opacity: 1; transform: scale(1); }
+}

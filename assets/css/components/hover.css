@@ -1,0 +1,60 @@
+.quantum-preview.btn-custom {
+    background: var(--bs-body-bg);
+    border-color: var(--border-light);
+    color: var(--text-main);
+    padding-inline: .25rem;
+}
+
+:is(.btn-custom, .table-btn-action, .sidebar-menu-link, .dropdown-item, .alert-custom-close):focus-visible {
+    outline: 3px solid var(--brand-forest-light);
+    outline-offset: 2px;
+}
+
+.table-custom tbody tr > td,
+.dropdown-menu .dropdown-item {
+    transition: background-color .18s ease, color .18s ease;
+}
+
+.table-btn-action {
+    border-radius: 50%;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .btn-custom:enabled:hover {
+        box-shadow: 0 4px 12px rgba(22, 23, 41, .12);
+    }
+
+    .quantum-preview.btn-custom:hover {
+        background: var(--card-background);
+        border-color: var(--brand-forest-light);
+    }
+
+    .table-btn-action:focus-visible {
+        background-color: var(--brand-lime-translucent);
+    }
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+    .btn-custom:enabled:hover:not(:active) {
+        transform: translateY(-2px);
+    }
+
+    .sidebar-menu-link > i {
+        transition: translate .18s ease;
+    }
+
+    .sidebar-menu-link:hover > i {
+        translate: 2px 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .btn-custom, .table-btn-action, .sidebar-menu-link, .dropdown-menu .dropdown-item,
+    .table-custom tbody tr, .table-custom tbody tr > td {
+        transition: none;
+    }
+
+    .btn-custom:active {
+        transform: none;
+    }
+}

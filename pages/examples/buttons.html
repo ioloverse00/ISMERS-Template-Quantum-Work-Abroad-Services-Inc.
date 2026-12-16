@@ -146,7 +146,7 @@
             aria-labelledby="btn-notifications">
             <div class="notification-header">
               <h6 class="notification-title">Notifications</h6>
-              <button class="btn-clear-all" type="button">Mark all read</button>
+<button class="btn-clear-all" type="button">Mark all read</button>
             </div>
             <div class="notification-list">
               <a href="#" class="notification-item">
@@ -186,7 +186,7 @@
     <div class="page-header">
       <div>
         <h1 class="page-title">Buttons & Alerts</h1>
-        <p class="page-subtitle">Premium reusable call-to-actions and responsive notice alert components.</p>
+        <p class="page-subtitle">Preview buttons, modal dialogs and inline notifications.</p>
       </div>
       <nav aria-label="breadcrumb">
         <ol class="breadcrumb mb-0">
@@ -198,6 +198,56 @@
     </div>
     <!-- END: Page Header Banner -->
 
+    <section class="card border-light shadow-sm p-4 mb-4" aria-labelledby="modal-examples">
+      <h2 class="card-title h5 mb-2" id="modal-examples">Alert modals</h2>
+      <p class="text-muted small mb-3">Choose a dialog to preview it. These examples leave your data unchanged.</p>
+      <div class="row row-cols-2 row-cols-md-3 row-cols-xl-6 g-2">
+          <div class="col">
+            <button type="button" class="btn-custom btn-custom-light w-100 py-3 flex-column quantum-preview"
+                    data-alert-demo="success" aria-haspopup="dialog">
+              <i class="bi bi-check-circle-fill text-success fs-4" aria-hidden="true"></i>
+              Success
+            </button>
+          </div>
+          <div class="col">
+            <button type="button" class="btn-custom btn-custom-light w-100 py-3 flex-column quantum-preview"
+                    data-alert-demo="error" aria-haspopup="dialog">
+              <i class="bi bi-x-circle-fill text-danger fs-4" aria-hidden="true"></i>
+              Error
+            </button>
+          </div>
+          <div class="col">
+            <button type="button" class="btn-custom btn-custom-light w-100 py-3 flex-column quantum-preview"
+                    data-alert-demo="warning" aria-haspopup="dialog">
+              <i class="bi bi-exclamation-triangle-fill text-warning-emphasis fs-4" aria-hidden="true"></i>
+              Warning
+            </button>
+          </div>
+          <div class="col">
+            <button type="button" class="btn-custom btn-custom-light w-100 py-3 flex-column quantum-preview"
+                    data-alert-demo="info" aria-haspopup="dialog">
+              <i class="bi bi-info-circle-fill text-primary fs-4" aria-hidden="true"></i>
+              Information
+            </button>
+          </div>
+          <div class="col">
+            <button type="button" class="btn-custom btn-custom-light w-100 py-3 flex-column quantum-preview"
+                    data-alert-demo="confirm" aria-haspopup="dialog">
+              <i class="bi bi-question-circle-fill text-primary-emphasis fs-4" aria-hidden="true"></i>
+              Confirmation
+            </button>
+          </div>
+          <div class="col">
+            <button type="button" class="btn-custom btn-custom-light w-100 py-3 flex-column quantum-preview"
+                    data-alert-demo="delete" aria-haspopup="dialog">
+              <i class="bi bi-trash3-fill text-danger fs-4" aria-hidden="true"></i>
+              Delete
+            </button>
+          </div>
+      </div>
+      <p class="small text-muted mb-0 mt-3 d-none" role="status" id="alert-result"></p>
+    </section>
+
     <!-- START: Main Components Grid Layout -->
     <div class="row g-4 mb-4">
 
@@ -208,18 +258,18 @@
 
           <h6 class="mb-3">Solid Color Buttons</h6>
           <div class="d-flex flex-wrap gap-2 mb-4">
-            <button class="btn-custom btn-custom-primary" type="button">Primary Button</button>
-            <button class="btn-custom btn-custom-secondary" type="button">Secondary Button</button>
-            <button class="btn-custom btn-custom-light" type="button">Light Button</button>
-            <button class="btn-custom btn-custom-danger" type="button">Danger Button</button>
-            <button class="btn-custom btn-custom-warning" type="button">Warning Button</button>
+<button class="btn-custom btn-custom-primary" type="button">Primary Button</button>
+<button class="btn-custom btn-custom-secondary" type="button">Secondary Button</button>
+<button class="btn-custom btn-custom-light" type="button">Light Button</button>
+<button class="btn-custom btn-custom-danger" type="button">Danger Button</button>
+<button class="btn-custom btn-custom-warning" type="button">Warning Button</button>
           </div>
 
           <h6 class="mb-3">Outline Buttons</h6>
           <div class="d-flex flex-wrap gap-2 mb-4">
-            <button class="btn-custom btn-custom-outline-primary" type="button">Outline Primary</button>
-            <button class="btn-custom btn-custom-outline-secondary" type="button">Outline Secondary</button>
-            <button class="btn-custom btn-custom-outline-danger" type="button">Outline Danger</button>
+<button class="btn-custom btn-custom-outline-primary" type="button">Outline Primary</button>
+<button class="btn-custom btn-custom-outline-secondary" type="button">Outline Secondary</button>
+<button class="btn-custom btn-custom-outline-danger" type="button">Outline Danger</button>
           </div>
 
           <h6 class="mb-3">Buttons with Icons</h6>
@@ -237,9 +287,9 @@
 
           <h6 class="mb-3">Button Sizing</h6>
           <div class="d-flex flex-wrap align-items-center gap-2">
-            <button class="btn-custom btn-custom-primary btn-custom-lg" type="button">Large Action</button>
-            <button class="btn-custom btn-custom-primary" type="button">Default Size</button>
-            <button class="btn-custom btn-custom-primary btn-custom-sm" type="button">Small Action</button>
+<button class="btn-custom btn-custom-primary btn-custom-lg" type="button">Large Action</button>
+<button class="btn-custom btn-custom-primary" type="button">Default Size</button>
+<button class="btn-custom btn-custom-primary btn-custom-sm" type="button">Small Action</button>
           </div>
         </div>
       </div>
@@ -324,6 +374,7 @@
   <script src="../../assets/js/components/sidebar.js"></script>
   <script src="../../assets/js/components/navbar.js"></script>
   <script src="../../assets/js/app.js"></script>
+  <script src="../../assets/js/components/alert-modal.js"></script>
   <script src="../../assets/js/pages/buttons.js"></script>
 </body>
 

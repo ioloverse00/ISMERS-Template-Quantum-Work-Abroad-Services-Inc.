@@ -3,3 +3,6 @@
 @import url('components/shell.css');
 @import url('components/controls.css');
 @import url('custom/utilities.css');
+@import url('components/alert-modal.css');
+@import url('components/hover.css');
+@import url('components/responsive.css');
